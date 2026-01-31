@@ -1,7 +1,7 @@
 # E-Commerce Data Analysis: RFM, Market Basket & Churn
 
 ## Описание проекта
-Комплексный анализ транзакционных данных британского онлайн-ритейлера (UK Online Retail) за 2 года (Ссфлка на датасет на Kaggle: https://www.kaggle.com/datasets/mashlyn/online-retail-ii-uci/data). Компания специализируется на оптовой продаже подарков и декора.
+Комплексный анализ транзакционных данных британского онлайн-ритейлера (UK Online Retail) за 2 года (Ссылка на датасет Kaggle: https://www.kaggle.com/datasets/mashlyn/online-retail-ii-uci/data). Компания специализируется на оптовой продаже подарков и декора.
 
 **Бизнес-цели:**
 1.  Сегментировать клиентскую базу для персонализации маркетинга.
