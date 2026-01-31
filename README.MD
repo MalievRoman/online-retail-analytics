@@ -44,7 +44,7 @@
 | Файл | Описание задачи |
 |------|-----------------|
 | **[01_eda_cleaning.ipynb](notebooks/01_eda_cleaning.ipynb)** | **Data Cleaning:** Обработка пропусков, удаление дубликатов, очистка от возвратов (Invoice 'C'). |
-| **[02_exploratory_analysis.ipynb](notebooks/02_exploratory_analysis.ipynb)** | **EDA:** Анализ динамики продаж, средний чек, топ стран и товаров. |
+| **[02_exploratory_analysis.ipynb](notebooks/02_exploritary_analysis.ipynb)** | **EDA:** Анализ динамики продаж, средний чек, топ стран и товаров. |
 | **[03_rfm_and_segmentation.ipynb](notebooks/03_rfm_and_segmentation.ipynb)** | **RFM Analysis:** Расчет метрик, скоринг клиентов, выделение 8 сегментов. |
 | **[04_market_basket.ipynb](notebooks/04_market_basket.ipynb)** | **MBA:** Поиск ассоциативных правил и популярных пар товаров (Co-occurrence). |
 | **[05_churn_basic_analysis.ipynb](notebooks/05_churn_basic_analysis.ipynb)** | **Churn:** Когортный анализ (Active / Sleeping / Churned) и оценка потерь. |
